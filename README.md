@@ -1,6 +1,6 @@
 # Strickland Home for Fire TV
 
-Downloads for a personal Fire TV launcher (version 0.8.1, test build with moving weather).
+Downloads for a personal Fire TV launcher (version 0.8.2, test build with moving weather).
 
 - Launcher: https://digitaldeth.github.io/tv/home.apk
 - Previous version (0.8.0): https://digitaldeth.github.io/tv/home-0.8.0.apk
